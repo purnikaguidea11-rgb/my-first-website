@@ -1,1 +1,3 @@
-# my-first-website
+# My First Website
+
+This is my first website created using HTML and GitHub Pages.
